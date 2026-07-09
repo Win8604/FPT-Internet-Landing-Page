@@ -75,4 +75,5 @@ Máy chủ backend sẽ chạy tại địa chỉ: [http://localhost:3000](http:
 
 - `/api/auth/...`: API xác thực và đăng nhập trang quản trị.
 - `/api/public/...`: Các API công khai dùng cho Landing Page không cần đăng nhập admin.
-- `/api/banners`, `/api/packages`, `/api/faqs`, `/api/games`, `/api/media`: Quản lý nội dung trong trang Dashboard (sử dụng Dynamic Route `[id]` hỗ trợ Next.js 15+).
+- `/api/banners`, `/api/packages`, `/api/faqs`, `/api/games`, `/api/media`: Quản lý nội dung trong trang Dashboard (sử dụng Dynamic Route `[id]` hỗ trợ Next.js 15+).  
+# FPT-Internet-Landing-Page 
